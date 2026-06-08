@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestao de Entrada e Saida dos Alunos - Colegio Shalom</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Menu principal">
+    <div class="brand">
+      <div class="logo">CS</div>
+      <div>
+        <strong>Colegio Shalom</strong>
+        <span>Entrada e Saida</span>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="school-card">
+      <strong>Colegio Shalom</strong>
+      <span>Bairro da Polana Canico</span>
+      <span>Rua Jose Macamo n.º 175</span>
+      <span>Cidade de Maputo</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-toggle" id="menuToggle" title="Abrir menu" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.8 18a7.2 7.2 0 1 1 0-14.4 7.2 7.2 0 0 1 0 14.4Z"/></svg>
+        <input id="globalSearch" type="search" placeholder="Pesquisar por nome, codigo, numero ou turma">
+        <div id="searchResults" class="search-results"></div>
+      </div>
+      <button class="btn ghost" id="backupSqlBtn">Backup SQL</button>
+      <button class="btn ghost" id="backupZipBtn">Backup ZIP</button>
+      <label class="btn file-btn">
+        Restaurar SQL
+        <input id="restoreFile" type="file" accept=".sql,.json">
+      </label>
+    </header>
+
+    <section class="page-head">
+      <div>
+        <p class="eyebrow">Sistema Web</p>
+        <h1 id="pageTitle">Dashboard</h1>
+      </div>
+      <div class="today-pill" id="todayPill"></div>
+    </section>
+
+    <section id="view" class="view"></section>
+  </main>
+
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="studentDrawer" class="drawer" aria-label="Historico individual">
+    <button class="icon-btn drawer-close" id="closeDrawer" title="Fechar" aria-label="Fechar">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div id="drawerContent"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

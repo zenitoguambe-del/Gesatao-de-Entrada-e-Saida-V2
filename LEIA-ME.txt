@@ -1,0 +1,19 @@
+Sistema: Gestao de Entrada e Saida dos Alunos
+Instituicao: Colegio Shalom
+
+Como abrir:
+1. Para instalar, execute o ficheiro Setup.exe.
+2. O instalador cria um atalho no Ambiente de Trabalho.
+3. Tambem pode abrir diretamente o ficheiro index.html no navegador.
+4. Use o menu lateral para navegar entre Dashboard, registos, turmas, alunos e relatorios.
+
+Local de instalacao:
+%LOCALAPPDATA%\ColegioShalom\GestaoEntradaSaida
+
+Notas de utilizacao:
+- Os dados ficam guardados no proprio navegador do computador.
+- O cadastro permite adicionar alunos manualmente ou importar um ficheiro CSV.
+- O botao "Baixar formulario" gera o modelo para importacao.
+- As listas e relatorios podem ser exportados para PDF, Excel e Word.
+- O PDF usa a janela de impressao do navegador; escolha "Guardar como PDF".
+- O backup SQL guarda todos os dados atuais e pode ser restaurado no proprio sistema.

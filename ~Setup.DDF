@@ -1,0 +1,26 @@
+;Auto-generated Diamond Directive File. Can be deleted without harm.
+.Set CabinetNameTemplate=C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\~Setup.CAB
+.Set CompressionType=LZX
+.Set CompressionLevel=7
+.Set InfFileName=C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\~Setup_LAYOUT.INF
+.Set RptFileName=C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\~Setup.RPT
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=0
+.Set InfCabinetLineFormat=*cab#*=Application Source Media,*cabfile*,0
+.Set Compress=on
+.Set CompressionMemory=21
+.Set DiskDirectoryTemplate=
+.Set Cabinet=ON
+.Set MaxCabinetSize=999999999
+.Set InfDiskHeader=
+.Set InfDiskLineFormat=
+.Set InfCabinetHeader=[SourceDisksNames]
+.Set InfFileHeader=
+.Set InfFileHeader1=[SourceDisksFiles]
+.Set InfFileLineFormat=*file*=*cab#*,,*size*,*csum*
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\work\installer\install.bat"
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\index.html"
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\styles.css"
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\app.js"
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\LEIA-ME.txt"
+"C:\Users\Cshal\Documents\Codex\2026-06-03\peco-que-me-gere-o-sistema\outputs\ABRIR-SISTEMA.bat"
